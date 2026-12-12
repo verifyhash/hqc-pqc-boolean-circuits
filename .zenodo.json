@@ -1,0 +1,25 @@
+{
+  "title": "NIST HQC Post-Quantum KEM Zero-NOT Boolean Circuits (GF(2^8) Reed-Solomon and Duplicated RM(1,7) Hadamard Decoders \u2014 17 Circuits)",
+  "upload_type": "software",
+  "description": "Seventeen verified zero-NOT {AND, XOR, XNOR} Boolean circuits for HQC (HQC-128, HQC-192, HQC-256), selected by NIST for post-quantum KEM standardization in March 2025. Includes outer Reed-Solomon GF(2^8)/0x11D primitives (mul/mac: 24 AND at AD=1; inv: 32 AND [min_and] and 33 AND at AD=4 [min_ad]; div: 56 AND [min_and] and 57 AND at AD=5 [min_ad]; pow3/pow5 at AD=1; iszero 7 AND; Estrin-4 eval 72 AND at AD=2) and inner Reed-Muller RM(1,7) encoder (0 AND) plus constant-time Fast Hadamard Transform soft decoders for m=1 (min_and: 7,076 AND; min_ad: 14,564 AND / AD=48), HQC-128 m=3 (min_and: 8,674 AND; min_ad: 19,195 AND / AD=51), and HQC-192/256 m=5 (min_and: 10,464 AND; min_ad: 23,560 AND / AD=59).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "HQC",
+    "post-quantum cryptography",
+    "NIST PQC",
+    "Reed-Muller",
+    "Reed-Solomon",
+    "Fast Hadamard Transform",
+    "GF(2^8)",
+    "Boolean circuits",
+    "MPC",
+    "side-channel masking",
+    "AND-depth"
+  ]
+}

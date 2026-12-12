@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use these verified NIST HQC Post-Quantum KEM Boolean circuits, please cite this repository."
+title: "NIST HQC Post-Quantum KEM Zero-NOT Boolean Circuits (GF(2^8) Reed-Solomon and Duplicated RM(1,7) Hadamard Decoders)"
+authors:
+  - name: "VerifyHash"
+license: MIT
+repository-code: "https://github.com/verifyhash/hqc-pqc-boolean-circuits"

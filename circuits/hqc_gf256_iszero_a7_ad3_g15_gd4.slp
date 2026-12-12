@@ -1,0 +1,20 @@
+# NIST HQC Post-Quantum KEM Primitive (hqc_gf256_iszero) - LSB-first little-endian
+# Basis: {AND, XOR, XNOR} (0 NOT gates, 0 dead gates)
+# Stats: Total=15, AND=7, XOR=4, XNOR=4, GD=4, AD=3
+Inputs: x0 x1 x2 x3 x4 x5 x6 x7
+Outputs: y0
+AND t0 x0 x1
+XOR t1 x0 x1
+AND t2 x2 x3
+XOR t3 x2 x3
+AND t4 x4 x5
+XOR t5 x4 x5
+AND t6 x6 x7
+XOR t7 x6 x7
+XNOR t8 t0 t1
+XNOR t9 t2 t3
+AND t10 t8 t9
+XNOR t11 t4 t5
+XNOR t12 t7 t6
+AND t13 t11 t12
+AND y0 t10 t13
